@@ -17,7 +17,7 @@ so better retrieval of past experience makes a better agent. Prize pool **$10,00
 | I want to | Go to |
 |---|---|
 | Read the rules, task definition, evaluation and dates | <https://wsdm2027-cup.github.io/agenticsearch/> |
-| Register my team (opens Nov 18, 2026 · closes Dec 27, 2026) | [Registration form](https://docs.google.com/forms/d/e/1FAIpQLSddTIzBP3PdGSzp6jAiMErPn8EvGdzsxvKf4Ra8H5TgE26DmA/viewform?pli=1) |
+| Register my team (opens Nov 18, 2026 · closes 23:59 HKT, Dec 22, 2026) | [Registration form](https://docs.google.com/forms/d/e/1FAIpQLSddTIzBP3PdGSzp6jAiMErPn8EvGdzsxvKf4Ra8H5TgE26DmA/viewform?pli=1) |
 | Download trajectories, development tasks and resources | [Hugging Face dataset](https://huggingface.co/datasets/agentic-search-review-team/agentic-search) |
 | Get the runtime, baselines and installation guide | [`starter-kit/`](starter-kit/README.md) |
 | Submit my image (portal opens Dec 4, 2026) | [Submission portal](https://wsdm2027-submission-portal.wsdm2027-cup.workers.dev/) |
@@ -51,7 +51,7 @@ Only the middle step is yours. Practical constraints:
 | Scoring | mean of the three domain means |
 | Submission limit | **5 attempts in total**, never reset |
 | Prize pool | $10,000 — 1 gold ($3,000), 2 silver ($2,000 each), 3 bronze ($1,000 each) |
-| Registration deadline | **Dec 27, 2026** — new teams only; registration does not reopen |
+| Registration deadline | **23:59 HKT (UTC+8) on Dec 22, 2026** — new teams only; registration does not reopen |
 
 ## Important dates
 
@@ -60,9 +60,11 @@ The timeline is maintained on the challenge site so that it never drifts from th
 **<https://wsdm2027-cup.github.io/agenticsearch/#dates>**
 
 Four dates you cannot miss: registration opens **Nov 18, 2026**, the submission portal opens
-**Dec 4, 2026**, registration and the mid-term cutoff fall on **Dec 27, 2026**, and the final
-submission deadline is **Feb 5, 2027**. Submissions received by Dec 27 appear on the mid-term
-leaderboard; later ones appear only in the final results.
+**Dec 4, 2026**, registration closes at **23:59 HKT (UTC+8) on Dec 22, 2026**, and the mid-term cutoff
+is **23:59 HKT (UTC+8) on Dec 27, 2026** (the final submission deadline is **Feb 5, 2027**).
+The submission portal remains open after the mid-term cutoff: submissions are still accepted as
+usual until **Feb 5, 2027**, and those received after the Dec 27 cutoff count toward the final score
+only — they are not shown on the mid-term leaderboard.
 
 ## Data
 

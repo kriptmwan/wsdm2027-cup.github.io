@@ -149,14 +149,14 @@ object numbers or assume the same locations.</pre>
       <div class="registration">
         <div class="registration-text">
           <h3>Registration Form</h3>
-          <p>Register your team before Dec 27, 2026. Registration opens on Nov 18, 2026.</p>
+          <p>Register your team by 23:59 Hong Kong time (UTC+8) on Dec 22, 2026. Registration opens on Nov 18, 2026.</p>
         </div>
         <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSddTIzBP3PdGSzp6jAiMErPn8EvGdzsxvKf4Ra8H5TgE26DmA/viewform?pli=1" target="_blank" rel="noopener">Open the registration form</a>
       </div>
 
       <p>All submissions are evaluated using the same organizer-controlled agent, model configuration, tools, and execution limits. Participants develop methods for retrieving and using historical trajectories. The starter kit currently uses Qwen3.5-9B; see the <a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit">installation guide</a> for local setup.</p>
       <ol class="steps">
-        <li><strong>Register.</strong> Submit the registration form above. New teams must register by Dec 27, 2026, which is also the mid-term submission cutoff; registration does not reopen afterwards.</li>
+        <li><strong>Register.</strong> Submit the registration form above. New teams must register by 23:59 Hong Kong time (UTC+8) on Dec 22, 2026; registration does not reopen afterwards.</li>
         <li><strong>Install the starter kit and run a baseline.</strong> Follow the <a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit">installation guide</a> to download the data, build both images and run a baseline. The <a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit">starter kit</a> provides the runtime and four baselines; download the trajectory corpora, development tasks and environment resources separately. One command starts the official and algorithm containers together. The starter runtime defaults to 300 seconds per task, 50 actions and 50 model calls. Methods may combine multiple references; the retrieval baselines use one by default.</li>
         <li><strong>Implement your method with a Docker image.</strong> Write your method in <code>algorithms/methods/</code>, rebuild your algorithm image (<a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit/docker">docker/</a>), and evaluate it on the development tasks. The algorithm runs on CPU, with model files prepared in the image for offline use.</li>
         <li><strong>Export the image and submit one zip.</strong> Build a single <code>submission.zip</code>. Unzipping it must give these five items at the top level, never a second <code>submission/</code> folder:
@@ -172,7 +172,7 @@ object numbers or assume the same locations.</pre>
 
       <div class="limit">
         <h3>Submission limit</h3>
-        <p>Each team has <strong>5 submission attempts in total for the whole competition</strong>. The limit runs from the portal opening on Dec 4, 2026 to the final deadline and is never reset.</p>
+        <p>Each team has <strong>5 submission attempts in total for the whole competition</strong>. The limit runs from the portal opening on Dec 4, 2026 to the final deadline and is never reset. The portal remains open after the Dec 27 mid-term cutoff: submissions are still accepted as usual, and those received after the cutoff count toward the final score only.</p>
       </div>
       <ul class="resources"><li><strong>Code and installation guide:</strong> <a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit">GitHub starter kit</a></li><li><strong>Data:</strong> <a href="https://huggingface.co/datasets/agentic-search-review-team/agentic-search">Hugging Face dataset</a></li><li><strong>Submission portal:</strong> <a href="https://wsdm2027-submission-portal.wsdm2027-cup.workers.dev/" target="_blank" rel="noopener">wsdm2027-submission-portal.wsdm2027-cup.workers.dev</a></li><li><strong>Questions and discussion:</strong> <a href="https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/issues">open an issue on GitHub</a> or email <a href="mailto:wsdm_cup_2027@163.com">wsdm_cup_2027@163.com</a></li></ul>
     </section>
@@ -246,7 +246,7 @@ object numbers or assume the same locations.</pre>
 
     <section id="dates">
       <h2>Important Dates</h2>
-      <p class="note">All dates and deadlines are in Hong Kong local time (UTC+8), including the Dec 27, 2026 registration and mid-term cutoff.</p>
+      <p class="note">All times are Hong Kong local time (UTC+8); both the Dec 22 registration deadline and the Dec 27 mid-term cutoff end at 23:59.</p>
       <ol class="timeline">
         <li class="timeline--past">
           <span class="timeline-date">Oct 17, 2026</span>
@@ -264,19 +264,24 @@ object numbers or assume the same locations.</pre>
           <p>The <a href="https://wsdm2027-submission-portal.wsdm2027-cup.workers.dev/" target="_blank" rel="noopener">submission portal</a> accepts packages from this date. Every submission counts towards the team's five-attempt limit.</p>
         </li>
         <li class="timeline--key">
+          <span class="timeline-date">Dec 22, 2026<span class="timeline-tag">Key deadline</span></span>
+          <h3>Registration closes</h3>
+          <p><strong>New teams must register by 23:59 Hong Kong time (UTC+8) on Dec 22, 2026</strong>; registration does not reopen afterwards.</p>
+        </li>
+        <li class="timeline--key">
           <span class="timeline-date">Dec 27, 2026<span class="timeline-tag">Key deadline</span></span>
-          <h3>Registration closes &middot; Mid-term submissions close</h3>
-          <p><strong>New teams must register by this date</strong>; registration does not reopen afterwards. Submissions received by Dec 27 are scored for the mid-term leaderboard. Later submissions are still accepted until the final deadline, but they appear only in the final results.</p>
+          <h3>Mid-term submissions close</h3>
+          <p><strong>The submission portal stays open after this date.</strong> Submissions received by 23:59 Hong Kong time (UTC+8) on Dec 27, 2026 are scored for the mid-term leaderboard. Submissions made after the cutoff are still accepted and evaluated as usual up to the final deadline, but they count toward the final score only and are not shown on the mid-term leaderboard.</p>
         </li>
         <li>
           <span class="timeline-date">Jan 5, 2027</span>
           <h3>Mid-term results published</h3>
-          <p>Scores on the private test set are published for every registered team, based on valid submissions received before Dec 27, 2026. The leaderboard is not updated afterwards, and later submissions appear only in the final results. The final ranking is decided after the submission deadline (Feb 5, 2027).</p>
+          <p>Scores on the private test set are published for every registered team, based on valid submissions received by 23:59 Hong Kong time (UTC+8) on Dec 27, 2026. The mid-term leaderboard is not updated afterwards, but the portal stays open and later submissions are still accepted; they count toward the final score only. The final ranking is decided after the submission deadline (Feb 5, 2027).</p>
         </li>
         <li>
           <span class="timeline-date">Feb 5, 2027</span>
           <h3>Submission deadline</h3>
-          <p>Exported algorithm images, matching source and build files, and submission READMEs are due. This is the last day to submit; results from submissions made after Dec 27 appear only in the final ranking.</p>
+          <p>Exported algorithm images, matching source and build files, and submission READMEs are due. This is the last day to submit. Submissions after the mid-term cutoff (Dec 27) are accepted as usual, and they count toward the final score only.</p>
         </li>
         <li>
           <span class="timeline-date">Feb 2027</span>
