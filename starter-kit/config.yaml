@@ -13,6 +13,7 @@ model:
   extra_body: {}  # Optional service/model-specific parameters.
 algorithm:
   endpoint: http://algorithm:8765
+  method: algorithms/methods/hybrid.py  # registered method; run with: python3 docker/launch.py run --method algorithms/methods/hybrid.py
   options: {}
 data:
   seed: 42
